@@ -27,7 +27,7 @@
 	],
 	"dependencies": {
 		"dasshu.badgified": { "version": ">=v1.0.5", "required": false },
-		"km7dev.server_api": "4.0.0"
+		"km7dev.server_api": "4.1.0"
 	},
 	"settings": {
 		"max-cache-time": {
