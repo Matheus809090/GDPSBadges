@@ -26,7 +26,8 @@
 		"gdps"
 	],
 	"dependencies": {
-		"dasshu.badgified": { "version": ">=v1.0.5", "required": false }
+		"dasshu.badgified": { "version": ">=v1.0.5", "required": false },
+		"km7dev.server_api": "4.0.0"
 	},
 	"settings": {
 		"max-cache-time": {
