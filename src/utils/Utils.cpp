@@ -1,5 +1,5 @@
 #include "Utils.hpp"
-#include <ServerAPIEvents.hpp>
+#include <km7dev.server_api/include/ServerAPIEvents.hpp>
 
 using namespace geode::prelude;
 
