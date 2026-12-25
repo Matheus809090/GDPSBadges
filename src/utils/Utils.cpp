@@ -12,8 +12,8 @@ std::string Utils::getBaseUrl() {
                 while (url.ends_with('/')) url = url.substr(0, url.size() - 1);
                 return url;
             }
-            return std::string{};
         }
+        return std::string{};
 
         // static_assert(GEODE_COMP_GD_VERSION == 22091, "Incompatible GD version for GDPS check");
 
